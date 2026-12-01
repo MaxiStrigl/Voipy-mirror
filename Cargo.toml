@@ -21,7 +21,7 @@ audio_thread_priority = "0.34.0"
 clap = { version = "4.5.4", features = ["derive"] }
 clearscreen = "4.0.6"
 core_affinity = "0.8.3"
-cpal = "0.17.0"
+cpal = { version = "0.18.2", features = ["pulseaudio", "pipewire" ] }
 daemon-protocol = { path = "./crates/daemon-protocol/" }
 directories = "6.0.0"
 fundsp = "0.20.0"
