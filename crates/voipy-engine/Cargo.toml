@@ -1,0 +1,6 @@
+[package]
+name = "voipy-engine"
+edition = "2024"
+version.workspace = true
+
+[dependencies]

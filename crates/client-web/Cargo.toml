@@ -1,0 +1,6 @@
+[package]
+name = "client-web"
+edition = "2024"
+version.workspace = true
+
+[dependencies]

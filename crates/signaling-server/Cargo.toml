@@ -1,0 +1,9 @@
+[package]
+name = "signaling-server"
+edition = "2024"
+version.workspace = true
+
+[dependencies]
+axum = "0.8.9"
+clap = "4.6.10"
+tower-http = { version = "0.7.1", features = ["fs", "cors"] }
