@@ -1,6 +1,9 @@
 [package]
 name = "voipy-app"
-edition = "2024"
+edition.workspace = true
 version.workspace = true
+
+[lints]
+workspace = true
 
 [dependencies]
